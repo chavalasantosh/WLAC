@@ -6,6 +6,7 @@ const navItems = [
   { path: '/dashboard', label: 'Dashboard', icon: '📊', desc: 'Overview & stats' },
   { path: '/scripts', label: 'Scripts', icon: '🔤', desc: '37+ writing systems' },
   { path: '/languages', label: 'Languages', icon: '🌍', desc: '8,800+ languages' },
+  { path: '/sandbox', label: 'Analyzer', icon: '🔬', desc: 'Live Unicode Parsing' },
   { path: '/analytics', label: 'Analytics', icon: '📈', desc: 'Charts & insights' },
   { path: '/mappings', label: 'Mappings', icon: '🗺️', desc: 'Script-language map' },
   { path: '/export', label: 'Export', icon: '📦', desc: 'Download data' },

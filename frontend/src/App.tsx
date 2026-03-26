@@ -18,6 +18,7 @@ const Analytics = lazy(() => import('./pages/Analytics'));
 const Mappings = lazy(() => import('./pages/Mappings'));
 const Export = lazy(() => import('./pages/Export'));
 const About = lazy(() => import('./pages/About'));
+const Analyzer = lazy(() => import('./pages/Analyzer'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 
 function LoadingFallback() {
@@ -52,7 +53,7 @@ export default function App() {
 
   return (
     <div 
-      className="min-h-screen bg-background text-zinc-50 font-sans selection:bg-blue-500/30 overflow-x-hidden"
+      className="min-h-screen bg-background text-zinc-50 font-sans selection:bg-blue-500/30 overflow-x-clip"
       style={{ '--mouse-x': `${mousePos.x}px`, '--mouse-y': `${mousePos.y}px` } as any}
     >
       {!isLanding && (
@@ -91,6 +92,7 @@ export default function App() {
                     <Route path="/analytics" element={<PageTransition><Analytics /></PageTransition>} />
                     <Route path="/mappings" element={<PageTransition><Mappings /></PageTransition>} />
                     <Route path="/export" element={<PageTransition><Export /></PageTransition>} />
+                    <Route path="/sandbox" element={<PageTransition><Analyzer /></PageTransition>} />
                     <Route path="/about" element={<PageTransition><About /></PageTransition>} />
                     <Route path="*" element={<PageTransition><NotFound /></PageTransition>} />
                   </Routes>

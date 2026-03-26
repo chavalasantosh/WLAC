@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -5,10 +7,16 @@
 @layer base {
   * { border-color: #27272a; }
   body {
-    font-family: 'IBM Plex Sans', system-ui, sans-serif;
-    background-color: #09090b;
-    color: #fafafa;
-    overflow-x: hidden;
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #050505;
+    color: #e4e4e7;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    letter-spacing: -0.03em;
+    color: #ffffff;
   }
 
   /* Premium scrollbar */
