@@ -3,7 +3,7 @@ import { useAppStore } from '../../store/useAppStore';
 import { cn } from '../../utils/cn';
 
 const navItems = [
-  { path: '/', label: 'Dashboard', icon: '📊', desc: 'Overview & stats' },
+  { path: '/dashboard', label: 'Dashboard', icon: '📊', desc: 'Overview & stats' },
   { path: '/scripts', label: 'Scripts', icon: '🔤', desc: '37+ writing systems' },
   { path: '/languages', label: 'Languages', icon: '🌍', desc: '8,800+ languages' },
   { path: '/analytics', label: 'Analytics', icon: '📈', desc: 'Charts & insights' },

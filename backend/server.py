@@ -2,6 +2,7 @@ import os
 import glob
 import math
 import logging
+import asyncio
 from typing import Dict, List, Optional, Any
 from collections import defaultdict
 import orjson  # type: ignore
@@ -221,21 +222,18 @@ async def get_language(code: str):
         raise HTTPException(status_code=404, detail="Language not found")
     return wrap(item)
 
-@app.get("/api/v1/search")
-async def search(q: str, page_size: int = 20):
-    """High-speed native fuzzy search."""
-    q_lower = q.lower()
+def _sync_search(q_lower: str, page_size: int, scripts_values: list, lang_values: list):
     res = []
     
     # Scripts scoring & search
-    for s in db.scripts.values():
+    for s in scripts_values:
         score = 0
         if q_lower in s.get("name", "").lower(): score += 10
         if q_lower == s.get("code", "").lower(): score += 20
         if score > 0: res.append((score, s))
         
     # Languages scoring & search
-    for l in db.languages.values():
+    for l in lang_values:
         score = 0
         if q_lower in l.get("name", "").lower(): score += 10
         if q_lower == l.get("code", "").lower(): score += 20
@@ -243,7 +241,19 @@ async def search(q: str, page_size: int = 20):
         if score > 0: res.append((score, l))
         
     res.sort(key=lambda x: x[0], reverse=True)
-    items = [r[1] for r in res[:page_size]]
+    return [r[1] for r in res[:page_size]]
+
+@app.get("/api/v1/search")
+async def search(q: str, page_size: int = 20):
+    """High-speed native multi-threaded search."""
+    q_lower = q.lower()
+    
+    # Offload the CPU-bound fuzz search to a separate thread,
+    # preventing the main ASGI loop from blocking under high concurrent load.
+    scripts_values = list(db.scripts.values())
+    lang_values = list(db.languages.values())
+    
+    items = await asyncio.to_thread(_sync_search, q_lower, page_size, scripts_values, lang_values)
     
     return wrap({"items": items})
 
