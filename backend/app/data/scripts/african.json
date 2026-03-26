@@ -1,0 +1,81 @@
+[
+  {
+    "code": "Ethi",
+    "name": "Ethiopic (Ge'ez)",
+    "group": "African",
+    "type": "abugida",
+    "direction": "LTR",
+    "unicode_version": "3.0",
+    "unicode_block": "U+1200–U+137F",
+    "language_count": 24,
+    "regions": ["Africa"],
+    "description": "Ethiopic (Fidäl) is an abugida used for Amharic, Tigrinya, Ge'ez, and other Ethiopian and Eritrean languages. Each base character has seven forms representing different vowel combinations.",
+    "sample_text": "ሰዎች ሁሉ ሲወለዱ ነጻና በክብርና በመብትም እኩሎች ናቸው።",
+    "characters": {
+      "base_syllables": "ሀ ሁ ሂ ሃ ሄ ህ ሆ ለ ሉ ሊ ላ ሌ ል ሎ ሐ ሑ ሒ ሓ ሔ ሕ ሖ መ ሙ ሚ ማ ሜ ም ሞ ሠ ሡ ሢ ሣ ሤ ሥ ሦ ረ ሩ ሪ ራ ሬ ር ሮ ሰ ሱ ሲ ሳ ሴ ስ ሶ ሸ ሹ ሺ ሻ ሼ ሽ ሾ ቀ ቁ ቂ ቃ ቄ ቅ ቆ በ ቡ ቢ ባ ቤ ብ ቦ ተ ቱ ቲ ታ ቴ ት ቶ ቸ ቹ ቺ ቻ ቼ ች ቾ ኀ ኁ ኂ ኃ ኄ ኅ ኆ ነ ኑ ኒ ና ኔ ን ኖ ኘ ኙ ኚ ኛ ኜ ኝ ኞ አ ኡ ኢ ኣ ኤ እ ኦ ከ ኩ ኪ ካ ኬ ክ ኮ ኸ ኹ ኺ ኻ ኼ ኽ ኾ ወ ዉ ዊ ዋ ዌ ው ዎ ዐ ዑ ዒ ዓ ዔ ዕ ዖ ዘ ዙ ዚ ዛ ዜ ዝ ዞ ዠ ዡ ዢ ዣ ዤ ዥ ዦ የ ዩ ዪ ያ ዬ ይ ዮ ደ ዱ ዲ ዳ ዴ ድ ዶ ጀ ጁ ጂ ጃ ጄ ጅ ጆ ገ ጉ ጊ ጋ ጌ ግ ጎ ጠ ጡ ጢ ጣ ጤ ጥ ጦ ጨ ጩ ጪ ጫ ጬ ጭ ጮ ጰ ጱ ጲ ጳ ጴ ጵ ጶ ጸ ጹ ጺ ጻ ጼ ጽ ጾ ፀ ፁ ፂ ፃ ፄ ፅ ፆ ፈ ፉ ፊ ፋ ፌ ፍ ፎ ፐ ፑ ፒ ፓ ፔ ፕ ፖ",
+      "numerals": "፩ ፪ ፫ ፬ ፭ ፮ ፯ ፰ ፱ ፲ ፳ ፴ ፵ ፶ ፷ ፸ ፹ ፺ ፻ ፼",
+      "punctuation": "፡ ። ፣ ፤ ፥ ፦ ፧ ፨"
+    },
+    "languages": ["Amharic", "Tigrinya", "Ge'ez", "Oromo", "Somali", "Tigre", "Blin", "Harari"],
+    "status": "active"
+  },
+  {
+    "code": "Tfng",
+    "name": "Tifinagh",
+    "group": "African",
+    "type": "alphabet",
+    "direction": "LTR",
+    "unicode_version": "4.1",
+    "unicode_block": "U+2D30–U+2D7F",
+    "language_count": 12,
+    "regions": ["Africa"],
+    "description": "Tifinagh is used for Berber/Amazigh languages across North Africa. Neo-Tifinagh was standardized by IRCAM in Morocco and adopted officially in 2003. The ancient form (Libyco-Berber) dates to at least the 3rd century BCE.",
+    "sample_text": "ⵉⵎⴷⴰⵏⴻⵏ, ⴰⴽⴽⴻⵏ ⵎⴰ ⵍⵍⴰⵏ ⵜⵜⵍⴰⵍⴻⵏ ⴷ ⵉⵍⴻⵍⵍⵉⵢⴻⵏ.",
+    "characters": {
+      "letters": "ⴰ ⴱ ⴲ ⴳ ⴴ ⴵ ⴶ ⴷ ⴸ ⴹ ⴺ ⴻ ⴼ ⴽ ⴾ ⴿ ⵀ ⵁ ⵂ ⵃ ⵄ ⵅ ⵆ ⵇ ⵈ ⵉ ⵊ ⵋ ⵌ ⵍ ⵎ ⵏ ⵐ ⵑ ⵒ ⵓ ⵔ ⵕ ⵖ ⵗ ⵘ ⵙ ⵚ ⵛ ⵜ ⵝ ⵞ ⵟ ⵠ ⵡ ⵢ ⵣ ⵤ ⵥ",
+      "punctuation": "⵰"
+    },
+    "languages": ["Tamazight", "Tashelhit", "Kabyle", "Tuareg", "Rif", "Shawiya"],
+    "status": "active"
+  },
+  {
+    "code": "Nkoo",
+    "name": "N'Ko",
+    "group": "African",
+    "type": "alphabet",
+    "direction": "RTL",
+    "unicode_version": "5.0",
+    "unicode_block": "U+07C0–U+07FF",
+    "language_count": 11,
+    "regions": ["Africa"],
+    "description": "N'Ko was created in 1949 by Solomana Kanté. It is used for Manding languages including Bambara, Dyula, and Mandinka. The name means 'I say' in all Manding languages. Written right-to-left.",
+    "sample_text": "ߡߍ߲ ߓߊ߯ߙߊ ߞߍ߫ ߝߐ ߘߐ߫ ߞߏ ߕߎ߬ ߡߊ߫.",
+    "characters": {
+      "letters": "ߊ ߋ ߌ ߍ ߎ ߏ ߐ ߑ ߒ ߓ ߔ ߕ ߖ ߗ ߘ ߙ ߚ ߛ ߜ ߝ ߞ ߟ ߠ ߡ ߢ ߣ ߤ ߥ ߦ ߧ ߨ ߩ ߪ",
+      "diacritics": "߫ ߬ ߭ ߮ ߯ ߰ ߱ ߲ ߳ ߴ ߵ ߶ ߷ ߸ ߹",
+      "numerals": "߀ ߁ ߂ ߃ ߄ ߅ ߆ ߇ ߈ ߉"
+    },
+    "languages": ["Bambara", "Dyula", "Mandinka", "Maninka", "Susu", "Vai"],
+    "status": "active"
+  },
+  {
+    "code": "Adlm",
+    "name": "Adlam",
+    "group": "African",
+    "type": "alphabet",
+    "direction": "RTL",
+    "unicode_version": "9.0",
+    "unicode_block": "U+1E900–U+1E95F",
+    "language_count": 4,
+    "regions": ["Africa"],
+    "description": "Adlam was created around 1987 by brothers Ibrahima and Abdoulaye Barry to write Fulfulde (Fula). 'Adlam' stands for Alkule Dandayɗe Leñol Mulugol — 'the alphabet that keeps the people from being lost'. Written right-to-left.",
+    "sample_text": "𞤁𞤫𞤲 𞥋𞤫 𞤶𞤢𞤤𞤤𞤫 𞤣𞤂 𞤲𞤫 𞤲𞤫𞤣𞥆𞤢𞤲𞤣𞤢𞤺𞤢𞤤.",
+    "characters": {
+      "uppercase": "𞤀 𞤁 𞤂 𞤃 𞤄 𞤅 𞤆 𞤇 𞤈 𞤉 𞤊 𞤋 𞤌 𞤍 𞤎 𞤏 𞤐 𞤑 𞤒 𞤓 𞤔 𞤕 𞤖 𞤗 𞤘 𞤙 𞤚 𞤛",
+      "lowercase": "𞤢 𞤣 𞤤 𞤥 𞤦 𞤧 𞤨 𞤩 𞤪 𞤫 𞤬 𞤭 𞤮 𞤯 𞤰 𞤱 𞤲 𞤳 𞤴 𞤵 𞤶 𞤷 𞤸 𞤹 𞤺 𞤻 𞤼 𞤽",
+      "numerals": "𞥐 𞥑 𞥒 𞥓 𞥔 𞥕 𞥖 𞥗 𞥘 𞥙"
+    },
+    "languages": ["Fulfulde", "Pulaar", "Pular"],
+    "status": "active"
+  }
+]

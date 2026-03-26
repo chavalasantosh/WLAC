@@ -1,0 +1,115 @@
+[
+  {
+    "code": "Latn",
+    "name": "Latin",
+    "group": "European",
+    "type": "alphabet",
+    "direction": "LTR",
+    "unicode_version": "1.0",
+    "unicode_block": "U+0000–U+007F, U+0080–U+00FF, U+0100–U+024F",
+    "language_count": 3500,
+    "regions": ["Europe", "Americas", "Africa", "Oceania", "Asia"],
+    "description": "The Latin (Roman) alphabet is the most widely used writing system in the world, used by an estimated 70% of the world's population. Originally developed to write Latin, it has been adapted for thousands of languages worldwide.",
+    "sample_text": "All human beings are born free and equal in dignity and rights.",
+    "characters": {
+      "uppercase": "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "lowercase": "a b c d e f g h i j k l m n o p q r s t u v w x y z",
+      "diacritics": "À Á Â Ã Ä Å Æ Ç È É Ê Ë Ì Í Î Ï Ð Ñ Ò Ó Ô Õ Ö Ø Ù Ú Û Ü Ý Þ ß à á â ã ä å æ ç è é ê ë ì í î ï ð ñ ò ó ô õ ö ø ù ú û ü ý þ ÿ",
+      "ligatures": "Œ œ Æ æ ﬁ ﬂ ﬀ ﬃ ﬄ",
+      "numerals": "0 1 2 3 4 5 6 7 8 9",
+      "punctuation": ". , ; : ! ? ' \" - – — … ( ) [ ] { } / \\ @ # $ % ^ & * + = < > | ~ ` _",
+      "currency_symbols": "$ € £ ¥ ¢ ₹",
+      "special_symbols": "© ® ™ § ¶ † ‡ ° ± × ÷"
+    },
+    "languages": ["English", "Spanish", "French", "Portuguese", "German", "Italian", "Turkish", "Vietnamese", "Indonesian", "Swahili"],
+    "status": "active"
+  },
+  {
+    "code": "Cyrl",
+    "name": "Cyrillic",
+    "group": "European",
+    "type": "alphabet",
+    "direction": "LTR",
+    "unicode_version": "1.0",
+    "unicode_block": "U+0400–U+04FF",
+    "language_count": 130,
+    "regions": ["Europe", "Asia"],
+    "description": "Cyrillic script was developed in the First Bulgarian Empire in the 9th century, based on Greek uncial script. It is used for over 50 languages, primarily Slavic but also Turkic, Mongolic, and other language families.",
+    "sample_text": "Все люди рождаются свободными и равными в своём достоинстве и правах.",
+    "characters": {
+      "uppercase": "А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я",
+      "lowercase": "а б в г д е ё ж з и й к л м н о п р с т у ф х ц ч ш щ ъ ы ь э ю я",
+      "diacritics": "Ђ Ѓ Є Ѕ І Ї Ј Љ Њ Ћ Ќ Ў Џ Ґ Ғ Қ Ң Ү Ұ Ҳ Һ Ә Ө",
+      "numerals": "0 1 2 3 4 5 6 7 8 9",
+      "punctuation": ". , ; : ! ? « » — – ‚ „ … ( )",
+      "special_symbols": "₽ №"
+    },
+    "languages": ["Russian", "Ukrainian", "Belarusian", "Bulgarian", "Serbian", "Macedonian", "Kazakh", "Kyrgyz", "Tajik", "Mongolian"],
+    "status": "active"
+  },
+  {
+    "code": "Grek",
+    "name": "Greek",
+    "group": "European",
+    "type": "alphabet",
+    "direction": "LTR",
+    "unicode_version": "1.0",
+    "unicode_block": "U+0370–U+03FF",
+    "language_count": 3,
+    "regions": ["Europe"],
+    "description": "The Greek alphabet has been in continuous use since the 8th century BCE, making it one of the oldest writing systems still in active use. It was the first alphabet to include vowels as separate letters and is the ancestor of Latin and Cyrillic.",
+    "sample_text": "Όλοι οι άνθρωποι γεννιούνται ελεύθεροι και ίσοι στην αξιοπρέπεια και τα δικαιώματα.",
+    "characters": {
+      "uppercase": "Α Β Γ Δ Ε Ζ Η Θ Ι Κ Λ Μ Ν Ξ Ο Π Ρ Σ Τ Υ Φ Χ Ψ Ω",
+      "lowercase": "α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ σ ς τ υ φ χ ψ ω",
+      "diacritics": "ά έ ή ί ό ύ ώ ϊ ϋ ΐ ΰ",
+      "numerals": "0 1 2 3 4 5 6 7 8 9",
+      "punctuation": ". , · ; ! — « » ( )",
+      "special_symbols": "€"
+    },
+    "languages": ["Greek", "Tsakonian", "Cappadocian Greek"],
+    "status": "active"
+  },
+  {
+    "code": "Armn",
+    "name": "Armenian",
+    "group": "European",
+    "type": "alphabet",
+    "direction": "LTR",
+    "unicode_version": "1.0",
+    "unicode_block": "U+0530–U+058F",
+    "language_count": 2,
+    "regions": ["Europe", "Asia"],
+    "description": "The Armenian alphabet was created by Mesrop Mashtots in 405 CE. Originally 36 letters, it now has 39. It is used exclusively for the Armenian language and has a distinctive cursive and angular form.",
+    "sample_text": "Բոdelays մարադիկdelays delays ancipdelays idelays idelays idelays idelaysdelaysdelaysdelaysdelays delays delays delays delays delays",
+    "characters": {
+      "uppercase": "Ա Բ Գ Դ Ե Զ Է Ը Թ Ժ Ի Լ Խ Ծ Կ Հ Ձ Ղ Ճ Մ Յ Ն Շ Ո Չ Պ Ջ Ռ Ս Վ Տ Ր Ց Ւ Փ Ք Օ Ֆ",
+      "lowercase": "ա բ գ դ delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays",
+      "numerals": "0 1 2 3 4 5 6 7 8 9",
+      "punctuation": "։ ՝ ՜ ՛ ՞ ՟ ֊ « »"
+    },
+    "languages": ["Armenian", "Western Armenian"],
+    "status": "active"
+  },
+  {
+    "code": "Geor",
+    "name": "Georgian",
+    "group": "European",
+    "type": "alphabet",
+    "direction": "LTR",
+    "unicode_version": "1.0",
+    "unicode_block": "U+10A0–U+10FF",
+    "language_count": 4,
+    "regions": ["Europe", "Asia"],
+    "description": "Georgian script (Mkhedruli) has been used since the 11th century. Unlike most alphabets, it has no uppercase/lowercase distinction in everyday use. Georgian is a unique writing system not derived from any other.",
+    "sample_text": "ყველა ადამიანი იბადება თავისუფალი და თანასწორი თავისი ღირსებითა და უფლებებით.",
+    "characters": {
+      "letters": "ა ბ გ დ ე ვ ზ თ ი კ ლ მ ნ ო პ ჟ რ ს ტ უ ფ ქ ღ ყ შ ჩ ც ძ წ ჭ ხ ჯ ჰ",
+      "numerals": "0 1 2 3 4 5 6 7 8 9",
+      "punctuation": "։ ⸀ ⸁ « »",
+      "special_symbols": "₾"
+    },
+    "languages": ["Georgian", "Mingrelian", "Svan", "Laz"],
+    "status": "active"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "code": "Hang",
+    "name": "Hangul",
+    "group": "East Asian",
+    "type": "alphabet",
+    "direction": "LTR",
+    "unicode_version": "1.1",
+    "unicode_block": "U+AC00–U+D7AF, U+1100–U+11FF, U+3130–U+318F",
+    "language_count": 2,
+    "regions": ["Asia"],
+    "description": "Hangul was created by King Sejong the Great in 1443. It is a featural alphabet where consonant shapes are based on articulatory phonetics. Letters are combined into syllable blocks. UNESCO praised it as one of the most scientific writing systems.",
+    "sample_text": "모든 인간은 태어날 때부터 자유로우며 그 존엄과 권리에 있어 동등하다.",
+    "characters": {
+      "consonants_velar": "ㄱ ㄲ ㅋ",
+      "consonants_dental": "ㄷ ㄸ ㅌ",
+      "consonants_labial": "ㅂ ㅃ ㅍ",
+      "consonants_sibilants": "ㅅ ㅆ ㅈ ㅉ ㅊ",
+      "consonants_special": "ㄴ ㄹ ㅁ ㅇ ㅎ",
+      "independent_vowels": "ㅏ ㅐ ㅑ ㅒ ㅓ ㅔ ㅕ ㅖ ㅗ ㅘ ㅙ ㅚ ㅛ ㅜ ㅝ ㅞ ㅟ ㅠ ㅡ ㅢ ㅣ",
+      "numerals": "0 1 2 3 4 5 6 7 8 9",
+      "special_symbols": "₩"
+    },
+    "languages": ["Korean", "Cia-Cia"],
+    "status": "active"
+  },
+  {
+    "code": "Hira",
+    "name": "Hiragana",
+    "group": "East Asian",
+    "type": "syllabary",
+    "direction": "LTR",
+    "unicode_version": "1.0",
+    "unicode_block": "U+3040–U+309F",
+    "language_count": 1,
+    "regions": ["Asia"],
+    "description": "Hiragana is a Japanese syllabary used for native Japanese words, grammatical elements, and furigana readings. Each character represents a mora (sound unit). It was developed from cursive Chinese characters (man'yōgana).",
+    "sample_text": "すべての人間は、生れながらにして自由であり、かつ尊厳と権利とについて平等である。",
+    "characters": {
+      "base_syllables": "あ い う え お か き く け こ さ し す せ そ た ち つ て と な に ぬ ね の は ひ ふ へ ほ ま み む め も や ゆ よ ら り る れ ろ わ ゐ ゑ を ん",
+      "diacritics": "が ぎ ぐ げ ご ざ じ ず ぜ ぞ だ ぢ づ で ど ば び ぶ べ ぼ ぱ ぴ ぷ ぺ ぽ",
+      "special_symbols": "ゃ ゅ ょ っ ー ゔ",
+      "punctuation": "。 、 「 」 『 』 ～ ・"
+    },
+    "languages": ["Japanese"],
+    "status": "active"
+  },
+  {
+    "code": "Kana",
+    "name": "Katakana",
+    "group": "East Asian",
+    "type": "syllabary",
+    "direction": "LTR",
+    "unicode_version": "1.0",
+    "unicode_block": "U+30A0–U+30FF",
+    "language_count": 1,
+    "regions": ["Asia"],
+    "description": "Katakana is a Japanese syllabary used primarily for foreign loanwords, onomatopoeia, scientific terms, and emphasis. Each character represents a mora. It was derived from parts of Chinese characters (kanji).",
+    "sample_text": "カタカナ — ジャパニーズ スクリプト フォー フォーリン ワーズ",
+    "characters": {
+      "base_syllables": "ア イ ウ エ オ カ キ ク ケ コ サ シ ス セ ソ タ チ ツ テ ト ナ ニ ヌ ネ ノ ハ ヒ フ ヘ ホ マ ミ ム メ モ ヤ ユ ヨ ラ リ ル レ ロ ワ ヰ ヱ ヲ ン",
+      "diacritics": "ガ ギ グ ゲ ゴ ザ ジ ズ ゼ ゾ ダ ヂ ヅ デ ド バ ビ ブ ベ ボ パ ピ プ ペ ポ",
+      "special_symbols": "ャ ュ ョ ッ ー ヴ ヷ ヸ ヹ ヺ",
+      "punctuation": "。 、 「 」 ・"
+    },
+    "languages": ["Japanese"],
+    "status": "active"
+  },
+  {
+    "code": "Bopo",
+    "name": "Bopomofo",
+    "group": "East Asian",
+    "type": "syllabary",
+    "direction": "LTR",
+    "unicode_version": "1.0",
+    "unicode_block": "U+3100–U+312F",
+    "language_count": 2,
+    "regions": ["Asia"],
+    "description": "Bopomofo (Zhuyin) is a phonetic transcription system for Mandarin Chinese, used primarily in Taiwan. Created in 1913, it is used for education and input methods. Each symbol represents a phoneme in Mandarin.",
+    "sample_text": "ㄊㄞˊ ㄨㄢ ㄓㄨˋ ㄧㄣ ㄈㄨˊ ㄏㄠˋ",
+    "characters": {
+      "consonants_velar": "ㄅ ㄆ ㄇ ㄈ",
+      "consonants_dental": "ㄉ ㄊ ㄋ ㄌ",
+      "consonants_palatal": "ㄍ ㄎ ㄏ",
+      "consonants_retroflex": "ㄐ ㄑ ㄒ",
+      "consonants_sibilants": "ㄓ ㄔ ㄕ ㄖ",
+      "consonants_special": "ㄗ ㄘ ㄙ",
+      "independent_vowels": "ㄚ ㄛ ㄜ ㄝ ㄞ ㄟ ㄠ ㄡ ㄢ ㄣ ㄤ ㄥ ㄦ",
+      "tone_marks": "ˉ ˊ ˇ ˋ ˙",
+      "special_symbols": "ㄧ ㄨ ㄩ"
+    },
+    "languages": ["Mandarin Chinese", "Taiwanese Hokkien"],
+    "status": "active"
+  },
+  {
+    "code": "Yiii",
+    "name": "Yi",
+    "group": "East Asian",
+    "type": "syllabary",
+    "direction": "LTR",
+    "unicode_version": "3.0",
+    "unicode_block": "U+A000–U+A48F",
+    "language_count": 6,
+    "regions": ["Asia"],
+    "description": "The Modern Yi Script is a standardized syllabary used for the Yi languages of southwestern China. The 1975 standardization created 819 symbols representing all syllables in the Liangshan Yi dialect.",
+    "sample_text": "ꀀ ꀁ ꀂ ꀃ ꀄ ꀅ ꀆ ꀇ ꀈ ꀉ",
+    "characters": {
+      "syllable_chart": "ꀀ ꀁ ꀂ ꀃ ꀄ ꀅ ꀆ ꀇ ꀈ ꀉ ꀊ ꀋ ꀌ ꀍ ꀎ ꀏ ꀐ ꀑ ꀒ ꀓ ꀔ ꀕ ꀖ ꀗ ꀘ ꀙ ꀚ ꀛ ꀜ ꀝ ꀞ ꀟ ꀠ ꀡ ꀢ ꀣ ꀤ ꀥ ꀦ ꀧ ꀨ ꀩ ꀪ ꀫ ꀬ ꀭ ꀮ ꀯ",
+      "numerals": "꘠ ꘡ ꘢ ꘣ ꘤ ꘥ ꘦ ꘧ ꘨ ꘩"
+    },
+    "languages": ["Nuosu (Sichuan Yi)", "Nasu", "Wuding-Luquan", "Dayao"],
+    "status": "active"
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "code": "Cher",
+    "name": "Cherokee",
+    "group": "Americas",
+    "type": "syllabary",
+    "direction": "LTR",
+    "unicode_version": "3.0",
+    "unicode_block": "U+13A0–U+13FF",
+    "language_count": 1,
+    "regions": ["Americas"],
+    "description": "Cherokee syllabary was invented by Sequoyah (George Gist) around 1819. It consists of 85 characters, each representing a syllable. Within a few years of its creation, the Cherokee nation achieved near-universal literacy.",
+    "sample_text": "ᎠᏂᏴᏫ ᎤᎾᏗᎦᎵᏍᏗ ᏕᎯᏳᏓᏂᎳᏗ.",
+    "characters": {
+      "syllable_chart": "Ꭰ Ꭱ Ꭲ Ꭳ Ꭴ Ꭵ Ꭶ Ꭷ Ꭸ Ꭹ Ꭺ Ꭻ Ꭼ Ꭽ Ꭾ Ꭿ Ꮀ Ꮁ Ꮂ Ꮃ Ꮄ Ꮅ Ꮆ Ꮇ Ꮈ Ꮉ Ꮊ Ꮋ Ꮌ Ꮍ Ꮎ Ꮏ Ꮐ Ꮑ Ꮒ Ꮓ Ꮔ Ꮕ Ꮖ Ꮗ Ꮘ Ꮙ Ꮚ Ꮛ Ꮜ Ꮝ Ꮞ Ꮟ Ꮠ Ꮡ Ꮢ Ꮣ Ꮤ Ꮥ Ꮦ Ꮧ Ꮨ Ꮩ Ꮪ Ꮫ Ꮬ Ꮭ Ꮮ Ꮯ Ꮰ Ꮱ Ꮲ Ꮳ Ꮴ Ꮵ Ꮶ Ꮷ Ꮸ Ꮹ Ꮺ Ꮻ Ꮼ Ꮽ Ꮾ Ꮿ Ᏸ Ᏹ Ᏺ Ᏻ Ᏼ",
+      "numerals": "0 1 2 3 4 5 6 7 8 9"
+    },
+    "languages": ["Cherokee"],
+    "status": "active"
+  },
+  {
+    "code": "Cans",
+    "name": "Canadian Aboriginal Syllabics",
+    "group": "Americas",
+    "type": "abugida",
+    "direction": "LTR",
+    "unicode_version": "3.0",
+    "unicode_block": "U+1400–U+167F",
+    "language_count": 15,
+    "regions": ["Americas"],
+    "description": "Canadian Aboriginal Syllabics were devised by James Evans in 1840 for Cree. The system was later adapted for Ojibwe, Inuktitut, and other languages. Characters rotate to indicate different vowels — a unique featural principle.",
+    "sample_text": "ᑕᑯᑦ ᐃᓄᐃᑦ ᐱᐅᓂᖃᖅᑐᑦ ᓂᕈᐊᖃᖅᑐᑎᒃ.",
+    "characters": {
+      "syllable_chart": "ᐁ ᐂ ᐃ ᐄ ᐅ ᐆ ᐇ ᐈ ᐉ ᐊ ᐋ ᐌ ᐍ ᐎ ᐏ ᐐ ᐑ ᐒ ᐓ ᐔ ᐕ ᐖ ᐗ ᐘ ᐙ ᐚ ᐛ ᐜ ᐝ ᐞ ᐟ ᐠ ᐡ ᐢ ᐣ ᐤ ᐥ ᐦ ᐧ ᐨ ᐩ ᐪ ᐫ ᐬ ᐭ ᐮ ᐯ ᐰ ᐱ ᐲ ᐳ ᐴ ᐵ ᐶ ᐷ ᐸ ᐹ ᐺ ᐻ ᐼ ᐽ ᐾ ᐿ ᑀ ᑁ ᑂ ᑃ ᑄ ᑅ ᑆ ᑇ ᑈ ᑉ ᑊ ᑋ ᑌ ᑍ ᑎ ᑏ ᑐ ᑑ",
+      "numerals": "0 1 2 3 4 5 6 7 8 9"
+    },
+    "languages": ["Cree", "Ojibwe", "Inuktitut", "Naskapi", "Blackfoot", "Moose Cree", "Plains Cree"],
+    "status": "active"
+  }
+]

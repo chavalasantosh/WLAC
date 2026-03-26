@@ -1,0 +1,49 @@
+[
+  {
+    "code": "Tibt",
+    "name": "Tibetan",
+    "group": "Central Asian",
+    "type": "abugida",
+    "direction": "LTR",
+    "unicode_version": "2.0",
+    "unicode_block": "U+0F00–U+0FFF",
+    "language_count": 15,
+    "regions": ["Asia"],
+    "description": "Tibetan script was derived from the Indian Brahmi script through the Gupta script in the 7th century. It is used for Classical Tibetan, Dzongkha, Ladakhi, and other Tibeto-Burman languages. Notable for stacking consonant clusters vertically.",
+    "sample_text": "འགྲོ་བ་མིའི་རིགས་རྒྱུད་ཡོངས་ལ་སྐྱེས་ཙམ་ཉིད་ནས་ཆེ་མཐོངས་དང༌།",
+    "characters": {
+      "consonants_velar": "ཀ ཁ ག ང",
+      "consonants_palatal": "ཅ ཆ ཇ ཉ",
+      "consonants_dental": "ཏ ཐ ད ན",
+      "consonants_labial": "པ ཕ བ མ",
+      "consonants_sibilants": "ཙ ཚ ཛ ཝ",
+      "consonants_special": "ཞ ཟ འ ཡ ར ལ ཤ ས ཧ ཨ",
+      "vowel_marks": "ི ུ ེ ོ ཱ ཱི ཱུ ྲྀ ླྀ",
+      "numerals": "༠ ༡ ༢ ༣ ༤ ༥ ༦ ༧ ༨ ༩",
+      "punctuation": "། ༎ ༏ ༐ ༑ ༔ ༺ ༻",
+      "special_symbols": "ༀ ༁ ༂ ༃ ༄ ༅ ༆ ༇ ༈ ༉ ༊"
+    },
+    "languages": ["Tibetan", "Dzongkha", "Ladakhi", "Balti", "Sherpa", "Sikkimese"],
+    "status": "active"
+  },
+  {
+    "code": "Mong",
+    "name": "Mongolian",
+    "group": "Central Asian",
+    "type": "alphabet",
+    "direction": "TTB",
+    "unicode_version": "3.0",
+    "unicode_block": "U+1800–U+18AF",
+    "language_count": 5,
+    "regions": ["Asia"],
+    "description": "Traditional Mongolian script is the oldest script used for Mongolian. Written vertically from top to bottom in columns running left to right. It was adapted from the Uyghur script in the 13th century.",
+    "sample_text": "ᠬᠦᠮᠦᠨ ᠪᠦᠬᠦᠨ ᠲᠦᠷᠦᠵᠦ ᠮᠡᠨᠳᠡᠯᠡᠬᠦ ᠡᠷᠬᠡ ᠴᠢᠯᠦᠭᠡ ᠲᠡᠢ",
+    "characters": {
+      "letters": "ᠠ ᠡ ᠢ ᠣ ᠤ ᠦ ᠧ ᠨ ᠩ ᠪ ᠫ ᠬ ᠭ ᠮ ᠯ ᠰ ᠱ ᠲ ᠳ ᠴ ᠵ ᠶ ᠷ ᠸ ᠹ ᠺ ᠻ ᠼ ᠽ ᠾ ᠿ ᡀ ᡁ ᡂ",
+      "numerals": "᠐ ᠑ ᠒ ᠓ ᠔ ᠕ ᠖ ᠗ ᠘ ᠙",
+      "punctuation": "᠀ ᠁ ᠂ ᠃ ᠄ ᠅ ᠆ ᠇ ᠈ ᠉ ᠊"
+    },
+    "languages": ["Mongolian", "Oirat", "Manchu", "Evenki", "Xibe"],
+    "status": "active"
+  }
+]

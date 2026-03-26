@@ -1,0 +1,97 @@
+[
+  {
+    "code": "Arab",
+    "name": "Arabic",
+    "group": "Semitic",
+    "type": "abjad",
+    "direction": "RTL",
+    "unicode_version": "1.0",
+    "unicode_block": "U+0600–U+06FF",
+    "language_count": 200,
+    "regions": ["Asia", "Africa"],
+    "description": "Arabic script is an abjad used for Arabic and adapted for many languages including Persian, Urdu, Pashto, and Malay (Jawi). It is written right-to-left with letters changing form based on their position in a word.",
+    "sample_text": "يولد جميع الناس أحراراً متساوين في الكرامة والحقوق.",
+    "characters": {
+      "base_letters": "ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي",
+      "initial_forms": "ﺑ ﺗ ﺛ ﺟ ﺣ ﺧ ﺳ ﺷ ﺻ ﺿ ﻃ ﻇ ﻋ ﻏ ﻓ ﻗ ﻛ ﻟ ﻣ ﻧ ﻫ ﻳ",
+      "diacritics": "َ ُ ِ ً ٌ ٍ ّ ْ ٰ ۡ",
+      "numerals": "٠ ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩",
+      "punctuation": "، ؛ ؟ ﴾ ﴿ ﴿ ۔",
+      "special_symbols": "ﷲ ﷺ ﷻ ﷽ ☪",
+      "currency_symbols": "﷼"
+    },
+    "transliteration": {
+      "system": "ALA-LC",
+      "consonant_map": {"ا": "ā", "ب": "b", "ت": "t", "ث": "th", "ج": "j", "ح": "ḥ", "خ": "kh", "د": "d", "ذ": "dh", "ر": "r", "ز": "z", "س": "s", "ش": "sh", "ص": "ṣ", "ض": "ḍ", "ط": "ṭ", "ظ": "ẓ", "ع": "ʿ", "غ": "gh", "ف": "f", "ق": "q", "ك": "k", "ل": "l", "م": "m", "ن": "n", "ه": "h", "و": "w", "ي": "y"}
+    },
+    "languages": ["Arabic", "Persian", "Urdu", "Pashto", "Kurdish", "Sindhi", "Uyghur", "Balochi", "Kashmiri"],
+    "status": "active"
+  },
+  {
+    "code": "Hebr",
+    "name": "Hebrew",
+    "group": "Semitic",
+    "type": "abjad",
+    "direction": "RTL",
+    "unicode_version": "1.0",
+    "unicode_block": "U+0590–U+05FF",
+    "language_count": 4,
+    "regions": ["Asia"],
+    "description": "Hebrew script (Ktav Ashuri) is used for Hebrew, Yiddish, Ladino, and Judeo-Arabic. It is an abjad where consonants are written and vowels are optionally indicated by diacritical marks (nikkud).",
+    "sample_text": "כל בני האדם נולדים חופשיים ושווים בכבודם ובזכויותיהם.",
+    "characters": {
+      "base_letters": "א ב ג ד ה ו ז ח ט י כ ך ל מ ם נ ן ס ע פ ף צ ץ ק ר ש ת",
+      "final_forms": "ך ם ן ף ץ",
+      "diacritics": "ּ ֲ ָ ַ ֵ ֶ ִ ֹ ֻ ְ ׁ ׂ",
+      "numerals": "0 1 2 3 4 5 6 7 8 9",
+      "punctuation": "־ ׀ ׃ ׆ ״ ׳",
+      "special_symbols": "₪ ✡"
+    },
+    "transliteration": {
+      "system": "ISO 259",
+      "consonant_map": {"א": "ʾ", "ב": "b", "ג": "g", "ד": "d", "ה": "h", "ו": "w", "ז": "z", "ח": "ḥ", "ט": "ṭ", "י": "y", "כ": "k", "ל": "l", "מ": "m", "נ": "n", "ס": "s", "ע": "ʿ", "פ": "p", "צ": "ṣ", "ק": "q", "ר": "r", "ש": "š", "ת": "t"}
+    },
+    "languages": ["Hebrew", "Yiddish", "Ladino", "Judeo-Arabic"],
+    "status": "active"
+  },
+  {
+    "code": "Syrc",
+    "name": "Syriac",
+    "group": "Semitic",
+    "type": "abjad",
+    "direction": "RTL",
+    "unicode_version": "3.0",
+    "unicode_block": "U+0700–U+074F",
+    "language_count": 5,
+    "regions": ["Asia"],
+    "description": "Syriac script evolved from the Aramaic alphabet. Three main styles exist: Esṭrangelā (classical), Serṭā (West Syriac), and Madnḥāyā (East Syriac). It was historically important as a literary language of the Middle East.",
+    "sample_text": "ܟܠ ܒܢܝ̈ܢܫܐ ܡܬܝܠܕܝܢ ܚܐܪ̈ܐ ܘܫ̈ܘܝܐ ܒܐܝܩܪܐ ܘܒܙܕ̈ܩܐ.",
+    "characters": {
+      "base_letters": "ܐ ܒ ܓ ܕ ܗ ܘ ܙ ܚ ܛ ܝ ܟ ܠ ܡ ܢ ܣ ܥ ܦ ܨ ܩ ܪ ܫ ܬ",
+      "diacritics": "ܰ ܱ ܲ ܳ ܴ ܵ ܶ ܷ ܸ ܹ ܺ ܻ ܼ ܽ ܾ ܿ ݀ ݁",
+      "punctuation": "܀ ܁ ܂ ܃ ܄ ܅ ܆ ܇ ܈ ܉ ܊ ܋ ܌ ܍"
+    },
+    "languages": ["Syriac", "Assyrian Neo-Aramaic", "Turoyo", "Chaldean Neo-Aramaic"],
+    "status": "limited"
+  },
+  {
+    "code": "Thaa",
+    "name": "Thaana",
+    "group": "Semitic",
+    "type": "abugida",
+    "direction": "RTL",
+    "unicode_version": "3.0",
+    "unicode_block": "U+0780–U+07BF",
+    "language_count": 1,
+    "regions": ["Asia"],
+    "description": "Thaana is a writing system used for Dhivehi, the official language of Maldives. It is unique in that its consonant letters are derived from both Arabic numerals and local numerals, with obligatory vowel diacritics.",
+    "sample_text": "ހުރިހާ އިންސާނުން ވެސް އުފަންވަނީ، ދަރަޖައާއި ހައްޤުތަކުގައި މިނިވަންކަމާއި ހަމަހަމަކަން ލިބިގެންވާ ބައެއްގެ ގޮތުގައެވެ.",
+    "characters": {
+      "base_letters": "ހ ށ ނ ރ ބ ޅ ކ އ ވ މ ފ ދ ތ ލ ގ ޏ ސ ޑ ޒ ޓ ޔ ޕ ޖ ޗ ޘ ޙ ޚ ޛ ޜ ޝ ޞ ޟ ޠ ޡ ޢ ޣ ޤ ޥ",
+      "diacritics": "ަ ާ ި ީ ު ޫ ެ ޭ ޮ ޯ ް",
+      "numerals": "0 1 2 3 4 5 6 7 8 9"
+    },
+    "languages": ["Dhivehi"],
+    "status": "active"
+  }
+]

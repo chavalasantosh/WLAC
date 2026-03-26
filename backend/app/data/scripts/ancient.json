@@ -1,0 +1,69 @@
+[
+  {
+    "code": "Runr",
+    "name": "Runic",
+    "group": "Ancient",
+    "type": "alphabet",
+    "direction": "LTR",
+    "unicode_version": "3.0",
+    "unicode_block": "U+16A0–U+16FF",
+    "language_count": 0,
+    "regions": ["Europe"],
+    "description": "Runic alphabets (futharks) were used by Germanic peoples from about 150 CE to 1100 CE. The Elder Futhark (24 runes) is the oldest, followed by the Younger Futhark and Anglo-Saxon Futhorc. Each rune represents a sound and has a symbolic name.",
+    "sample_text": "ᚠᚢᚦᚨᚱᚲ — Elder Futhark",
+    "characters": {
+      "letters": "ᚠ ᚡ ᚢ ᚣ ᚤ ᚥ ᚦ ᚧ ᚨ ᚩ ᚪ ᚫ ᚬ ᚭ ᚮ ᚯ ᚰ ᚱ ᚲ ᚳ ᚴ ᚵ ᚶ ᚷ ᚸ ᚹ ᚺ ᚻ ᚼ ᚽ ᚾ ᚿ ᛀ ᛁ ᛂ ᛃ ᛄ ᛅ ᛆ ᛇ ᛈ ᛉ ᛊ ᛋ ᛌ ᛍ ᛎ ᛏ ᛐ ᛑ ᛒ ᛓ ᛔ ᛕ ᛖ ᛗ ᛘ ᛙ ᛚ ᛛ ᛜ ᛝ ᛞ ᛟ ᛠ ᛡ ᛢ ᛣ ᛤ ᛥ ᛦ ᛧ ᛨ ᛩ ᛪ",
+      "punctuation": "᛫ ᛬ ᛭"
+    },
+    "languages": [],
+    "status": "historical"
+  },
+  {
+    "code": "Ogam",
+    "name": "Ogham",
+    "group": "Ancient",
+    "type": "alphabet",
+    "direction": "TTB",
+    "unicode_version": "3.0",
+    "unicode_block": "U+1680–U+169F",
+    "language_count": 0,
+    "regions": ["Europe"],
+    "description": "Ogham is a medieval alphabet used primarily to write Old Irish. It consists of strokes along or across a central line. Most Ogham inscriptions are found on stone monuments in Ireland and western Britain, dating from the 4th to 7th centuries.",
+    "sample_text": "᚛ᚈᚑᚌᚐᚔᚂ᚜",
+    "characters": {
+      "letters": "ᚁ ᚂ ᚃ ᚄ ᚅ ᚆ ᚇ ᚈ ᚉ ᚊ ᚋ ᚌ ᚍ ᚎ ᚏ ᚐ ᚑ ᚒ ᚓ ᚔ ᚕ ᚖ ᚗ ᚘ ᚙ ᚚ",
+      "punctuation": "᚛ ᚜",
+      "special_symbols": "᚝"
+    },
+    "languages": [],
+    "status": "historical"
+  },
+  {
+    "code": "Brah",
+    "name": "Brahmi",
+    "group": "Ancient",
+    "type": "abugida",
+    "direction": "LTR",
+    "unicode_version": "6.0",
+    "unicode_block": "U+11000–U+1107F",
+    "language_count": 0,
+    "regions": ["Asia"],
+    "description": "Brahmi is one of the oldest writing systems of South and Central Asia, from which nearly all Brahmic scripts descend (Devanagari, Tamil, Thai, Tibetan, etc.). The earliest inscriptions are the Edicts of Ashoka (3rd century BCE).",
+    "sample_text": "𑀅𑀰𑁄𑀓𑀲𑁆𑀬 𑀤𑁂𑀯𑀸𑀦𑀁𑀧𑀺𑀬𑀤𑀲𑀺",
+    "characters": {
+      "independent_vowels": "𑀅 𑀆 𑀇 𑀈 𑀉 𑀊 𑀋 𑀌 𑀍 𑀎 𑀏 𑀐 𑀑 𑀒",
+      "consonants_velar": "𑀓 𑀔 𑀕 𑀖 𑀗",
+      "consonants_palatal": "𑀘 𑀙 𑀚 𑀛 𑀜",
+      "consonants_retroflex": "𑀝 𑀞 𑀟 𑀠 𑀡",
+      "consonants_dental": "𑀢 𑀣 𑀤 𑀥 𑀦",
+      "consonants_labial": "𑀧 𑀨 𑀩 𑀪 𑀫",
+      "consonants_semivowels": "𑀬 𑀭 𑀮 𑀯",
+      "consonants_sibilants": "𑀰 𑀱 𑀲",
+      "consonant_aspirate": "𑀳",
+      "numerals": "𑁦 𑁧 𑁨 𑁩 𑁪 𑁫 𑁬 𑁭 𑁮 𑁯",
+      "punctuation": "𑁇 𑁈 𑁉 𑁊 𑁋 𑁌 𑁍"
+    },
+    "languages": [],
+    "status": "historical"
+  }
+]
